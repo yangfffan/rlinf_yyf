@@ -1,0 +1,2 @@
+export WANDB_API_KEY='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'
+bash examples/embodiment/eval_embodiment.sh yyf_maniskill_ppo_openpi

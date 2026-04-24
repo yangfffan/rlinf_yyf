@@ -21,8 +21,8 @@ runner:
   task_type: embodied
   logger:
     log_path: "../results"
-    project_name: rlinf
-    experiment_name: "maniskill_ppo_openpi"
+    project_name: yyf_rlinf
+    experiment_name: "yyf_maniskill_ppo_pi0"
     logger_backends: ["tensorboard","wandb"] # wandb, swanlab
 
   max_epochs: 1000
